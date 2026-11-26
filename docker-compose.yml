@@ -1,0 +1,7 @@
+services:
+  extract:
+    build: ./extract
+    environment:
+      OUT_DIR: /data/landing
+    volumes:
+      - ./data:/data
